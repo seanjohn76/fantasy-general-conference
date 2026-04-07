@@ -1,0 +1,14 @@
+# R internals
+.RData
+.Rhistory
+.Rproj.user/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
