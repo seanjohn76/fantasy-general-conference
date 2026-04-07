@@ -1,0 +1,49 @@
+grouped_word,grouped_word_count,count_per_talk,group_size,points_group,variants,theme_group,lookup
+love,1055,6.169590643,4 per talk,10,love|loved|loving|loves|lovingly,commandments,commandments1
+keep,294,1.719298246,1.2 per talk,35,keep|keeping|kept|keeps,commandments,commandments2
+law,98,0.573099415,0.5 per talk,80,law|laws,commandments,commandments3
+sunday,122,0.713450292,0.5 per talk,80,sunday|sabbath|sundays|sabbaths,commandments,commandments4
+obedience,59,0.34502924,0.3 per talk,150,obedience|obey|obeyed|obeying|obeys,commandments,commandments5
+honor,68,0.397660819,0.3 per talk,150,honor|honoring|honored|honorable|honors|honour,commandments,commandments6
+tithe,51,0.298245614,0.15 per talk,250,tithing|tithes|tithe,commandments,commandments7
+fast,43,0.251461988,0.15 per talk,250,fast|faster|fasting|fasted,commandments,commandments8
+life,1029,6.01754386,4 per talk,10,life|lives|lifetime|lifetimes,plan of salvation,plan of salvation1
+time,627,3.666666667,3 per talk,15,time|times|timing,plan of salvation,plan of salvation2
+earth,234,1.368421053,1.2 per talk,35,earth|earthly,plan of salvation,plan of salvation3
+happy,147,0.859649123,0.75 per talk,55,happiness|happy|happier|happiest,plan of salvation,plan of salvation4
+resurrect,122,0.713450292,0.5 per talk,80,resurrection|resurrected,plan of salvation,plan of salvation5
+celestial,95,0.555555556,0.5 per talk,80,celestial,plan of salvation,plan of salvation6
+physical,60,0.350877193,0.3 per talk,150,physical|physically,plan of salvation,plan of salvation7
+create,82,0.479532164,0.3 per talk,150,create|created|creation|creating|creations|creates,plan of salvation,plan of salvation8
+word,387,2.263157895,1.9 per talk,20,words|word,scripture study,scripture study1
+book,247,1.444444444,1.2 per talk,35,book|books,scripture study,scripture study2
+ask,297,1.736842105,1.2 per talk,35,asked|ask|asking|asks,scripture study,scripture study3
+scripture,190,1.111111111,0.75 per talk,55,scriptures|scripture,scripture study,scripture study4
+read,134,0.783625731,0.75 per talk,55,read|reading|reads,scripture study,scripture study5
+testament,56,0.32748538,0.3 per talk,150,testament,scripture study,scripture study6
+ponder,50,0.292397661,0.15 per talk,250,ponder|pondered|pondering,scripture study,scripture study7
+search,27,0.157894737,0.15 per talk,250,search|searching|searched,scripture study,scripture study8
+home,240,1.403508772,1.2 per talk,35,home|homes,wildcard1,wildcard11
+moment,140,0.81871345,0.75 per talk,55,moment|moments,wildcard1,wildcard12
+still,126,0.736842105,0.5 per talk,80,still|stillness,wildcard1,wildcard13
+direct,120,0.701754386,0.5 per talk,80,direction|directed|direct|directly|directing,wildcard1,wildcard14
+judge,51,0.298245614,0.15 per talk,250,judge|judgment|judged|judging|judges|judgments,wildcard1,wildcard15
+parable,45,0.263157895,0.15 per talk,250,parable|parables,wildcard1,wildcard16
+appreciate,39,0.228070175,0.15 per talk,250,appreciation|appreciate|appreciated,wildcard1,wildcard17
+vision,36,0.210526316,0.15 per talk,250,vision|visions,wildcard1,wildcard18
+spiritual,295,1.725146199,1.2 per talk,35,spiritual|spiritually,wildcard3,wildcard31
+declare,90,0.526315789,0.5 per talk,80,declared|declare|declares|declaring,wildcard3,wildcard32
+purpose,120,0.701754386,0.5 per talk,80,purpose|purposes,wildcard3,wildcard33
+effort,113,0.660818713,0.5 per talk,80,efforts|effort,wildcard3,wildcard34
+strive,82,0.479532164,0.3 per talk,150,strive|striving|strived,wildcard3,wildcard35
+exercise,49,0.286549708,0.15 per talk,250,exercise|exercising|exercised|exercises,wildcard3,wildcard36
+language,36,0.210526316,0.15 per talk,250,language|languages,wildcard3,wildcard37
+christlike,31,0.18128655,0.15 per talk,250,christlike,wildcard3,wildcard38
+experience,336,1.964912281,1.9 per talk,20,experience|experiences|experienced|experiencing,wildcard4,wildcard41
+answer,155,0.906432749,0.75 per talk,55,answer|answers|answered|answering,wildcard4,wildcard42
+individual,100,0.584795322,0.5 per talk,80,individual|individuals|individually,wildcard4,wildcard43
+commit,70,0.409356725,0.3 per talk,150,commitment|committed|commit|commitments|committing,wildcard4,wildcard44
+essential,67,0.391812865,0.3 per talk,150,essential|essence,wildcard4,wildcard45
+rescue,30,0.175438596,0.15 per talk,250,rescue|rescued|rescuing|rescues,wildcard4,wildcard46
+counselor,45,0.263157895,0.15 per talk,250,counselor|counselors,wildcard4,wildcard47
+culture,35,0.204678363,0.15 per talk,250,culture|cultures,wildcard4,wildcard48
