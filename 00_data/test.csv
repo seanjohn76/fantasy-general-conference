@@ -1,755 +1,562 @@
-grouped_word,points_group,variants
-christ,10,christ|christs
-jesus,10,jesus|NA
-god,10,god|gods
-lord,10,lord|lords
-life,10,life|lives|lifetime
-can,10,can
-love,10,love|loved|loving|loves|lovingly
-father,10,father|dad|fathers
-one,10,one|ones|oneness
-know,10,know|knew|knows|known|knowing
-savior,10,savior|saviour|saviors
-covenant,10,covenants|covenant|covenanted|covenanting|NA
-church,10,church|churches
-come,10,come|came|coming|comes|cometh
-day,10,day|days|daily
-may,10,may|might
-say,15,said|say|saying|says
-teach,15,taught|teachings|teach|teaching|teaches|teacher
-bless,15,blessings|blessing|blessed|bless|blesses
-time,15,time|times|timing
-faith,15,faith|faithful|faithfully|faithfulness|faiths
-make,15,make|made|making|makes
-preside,15,president|presidency|presidents|preside
-heaven,15,heavenly|heaven|heavens
-child,15,children|child|NA|NA
-feel,15,feel|felt|feelings|feeling|feels
-good,15,good|well|better|best|goodness
-truth,15,truth|true|truly|truths|truest
-power,15,power|powerful|powers
-see,15,see|saw|seen|sees|seeing
-temple,15,temple|temples
-holy,15,holy|holiness|holier|holiest
-prophet,20,prophet|prophets|prophetic|prophesied|seers|seer
-help,20,help|helped|helping|helps|helpful
-world,20,world|worldly|worldwide|worlds
-prayer,20,pray|prayer|prayers|prayed|praying|prayerfully
-receive,20,receive|received|receiving|receiveth|receives
-family,20,family|families|familiar
-testify,20,testify|witness|witnesses|testified|witnessed
-give,20,give|given|gave|gives|giving
-joy,20,joy|joyful|joyfully
-thing,20,things|thing
-live,20,live|living|lived
-great,20,great|greatest|greater
-unto,20,unto
-heart,20,heart|hearts
-name,20,name|names|named
-word,20,words|word
-way,20,way|ways
-serve,20,serve|service|serving|served|services|serviceable
-eternal,20,eternal|eternity|eternally|eternities
-people,20,people|peoples
-need,20,need|needed|needs
-follow,20,follow|following|followers|followed|follows
-become,20,become|became|becoming|becomes
-gospel,20,gospel|gospels
-strong,20,strength|strengthen|strong|stronger|strengthening
-man,20,man|men
-shall,20,shall|shalt
-upon,20,upon
-year,20,years|year
-son,20,son|sons
-promise,20,promise|promised|promises|promising
-spirit,20,spirit|spirits|spirited
-many,20,many
-even,20,even|evening
-like,20,like|likes
-find,20,find|found|finding|finds
-experience,35,experience|experiences|experienced|experiencing
-take,35,take|took|taking|taken|takes
-brother,35,brothers|brother|brethren
-keep,35,keep|keeping|kept|keeps
-think,35,think|thought|thinking|thinks
-member,35,members|member|membership
-also,35,also
-work,35,work|works|working|worked|wrought
-nelson,35,nelson|NA
-sister,35,sisters|sister
-spiritual,35,spiritual|spiritually
-every,35,every
-invite,35,invite|invitation|invited|invites|inviting
-ask,35,asked|ask|asking|asks
-lead,35,leaders|led|lead|leads|leader|leadership|leading
-sacred,35,sacred
-first,35,first
-peace,35,peace|peacemakers|peaceful|peaceable|peacemaker
-learn,35,learn|learned|learning
-call,35,called|call|calling|calls
-justice,35,just|justice
-now,35,now
-mission,35,mission|missionaries|missionary|missions
-doctrine,35,doctrine|doctrines
-book,35,book|books
-old,35,elder|old|oldest|older
-speak,35,speak|spoke|speaking|spoken|speaks|spake
-home,35,home|homes
-full,35,full|fulness|fully|fulfilled|fulfill|fulfilling
-repent,35,repent|repentance|repenting|repented
-hear,35,hear|heard|hearing|hears
-let,35,let|letting|lets
-earth,35,earth|earthly
-hope,35,hope|hoped|hopeful|hoping|hopes
-young,35,young|younger|youngest
-ghost,35,ghost
-never,35,never
-other,35,others
-understand,35,understand|understanding|understood|understands
-testimony,35,testimony|testimonies
-plan,35,plan|planned|planning|plans
-remember,35,remember|remembering|remembered|remembers
-command,35,commandments|commandment|commanded|command
-bring,35,bring|brought|brings|bringing
-today,35,today
-want,35,want|wanted|wants|wanting
-mormon,35,mormon
-atonement,35,atonement|atoning|atone|atoned|atones
-right,35,right|righteous|righteousness|righteously|rights
-trust,35,trust|trusting|trusted|trusts
-house,35,house|houses|housed
-look,35,look|looked|looking|looks
-place,35,place|places|placed|placing
-joseph,35,joseph
-always,35,always
-new,35,new
-seek,35,seek|seeking|sought|seeks
-agency,35,act|agency|actions|acting|action|acts|acted
-choose,35,choose|chosen|choosing|chose|chooses
-minister,55,ministry|ministering|minister|ministered
-begin,55,began|begin|beginning|begins|begun
-friend,55,friends|friend
-gift,55,gift|gifts|gifted
-marriage,55,sealed|sealing|marriage|married|seal|marry
-another,55,another
-share,55,share|shared|sharing|shares
-personal,55,personal|personally
-scripture,55,scriptures|scripture
-saint,55,saints|saint
-reveal,55,revelation|revealed|reveal|revelators|reveals
-sin,55,sins|sin|sinned
-bear,55,bear|born|bearing|bears|bore|borne
-meet,55,meeting|met|meet|meetings|meets
-mind,55,mind|minds|minded
-change,55,change|changed|changes|changing
-divine,55,divine|divinely
-mean,55,means|mean|meaning|meant
-gratitude,55,grateful|gratitude|thank|thanks|thanked|thanking
-hand,55,hand|hands|handed
-light,55,light|lights|lighter|lit|lighted
-baptism,55,baptism|baptized|baptismal|baptisms|baptize
-prepare,55,prepared|prepare|preparing|preparation|prepares
-disciple,55,disciples|disciple|discipleship
-ordinance,55,ordinances|ordinance
-relation,55,relationship|relationships|relation|relations
-russell,55,russell
-soul,55,soul|souls
-guide,55,guide|guidance|guiding|guided|guides
-parent,55,parents|parent|parenting
-restore,55,restored|restoration|restore|restoring|restores
-two,55,two
-build,55,build|building|built|builds
-face,55,face|faced|faces|facing
-example,55,example|examples
-perfect,55,perfect|perfectly|perfected|perfection|perfecting
-return,55,return|returned|returning|returns
-amen,55,amen
-away,55,away
-challenge,55,challenges|challenge|challenging|challenged
-must,55,must
-path,55,path|paths
-heal,55,healing|heal|healed|heals
-include,55,including|includes|include|included
-sustain,55,sustain|support|sustained|supported|sustaining
-happy,55,happiness|happy|happier|happiest
-knowledge,55,knowledge|wisdom|wise
-little,55,little|less
-priesthood,55,priesthood
-stand,55,stand|stood|standing|stands
-answer,55,answer|answers|answered|answering
-stake,55,stake|ward|stakes|wards
-desire,55,desire|desires|desired|desiring
-focus,55,focus|focused|focusing|focuses
-latter,55,latter|NA
-moment,55,moment|moments
-mortal,55,mortal|mortality|mortals
-use,55,use|used|using|uses
-much,55,much
-tell,55,told|tell|tells|telling
-leave,55,left|leave|leaving|leaves
-continue,55,continue|continues|continued|continually
-together,55,together
-woman,55,woman|women
-fill,55,filled|fill|fills|filling
-turn,55,turn|turned|turns|turning
-smith,55,smith
-yet,55,yet
-believe,55,believe|believed|believing|believes
-end,55,end|ended|ending|ends
-offer,55,offer|offering|offers|offered|offerings
-question,55,question|questions|questioned|questioning
-wonder,55,wonderful|wonder|wondered|wondering|wonders
-dear,55,dear
-gather,55,gathering|gather|gathered
-read,55,read|reading|reads
-back,55,back|backs
-important,55,important
-die,55,death|died|die|dies
-grow,55,grow|growing|grew|grows|grown
-often,55,often
-voice,55,voice|voices
-apostle,55,apostles|apostle
-get,55,get|got|getting|gets|gotten
-late,55,later|late
-lose,55,lost|lose|losing|loses
-part,55,part|parts|parted
-last,55,last|lasting|lasted|lasts
-high,55,higher|high|highest|highs
-kingdom,55,kingdom|kingdoms
-direct,80,direction|directed|direct|directly|directing
-walk,80,walk|walked|walking
-purpose,80,purpose|purposes
-inspire,80,inspired|inspire|inspiration|inspiring|inspires
-long,80,long|longer|longing|longest|longed|longs
-please,80,please|pleased|pleases|pleasing
-hold,80,hold|held|holding|holds
-still,80,still|stillness
-suffer,80,suffering|suffered|suffer|suffers
-eye,80,eyes|eye
-provide,80,provide|provides|provided|providing
-effort,80,efforts|effort
-without,80,without
-counsel,80,counsel|counseled|counseling|counsels
-deep,80,deeply|deep|deeper|deepest
-close,80,closer|close|closing|closed|closely|closeness
-mercy,80,mercy|merciful|mercies
-simple,80,simple|simply|simplest
-sunday,80,sunday|sabbath|sundays
-increase,80,increase|increased|increasing|increases
-nephi,80,nephi|NA
-open,80,open|opened|opening|opens
-thy,80,thy
-celestial,80,celestial
-matter,80,matter|matters|mattered
-forgive,80,forgiveness|forgive|forgiven|forgiving|forgives
-require,80,requires|required|require|requirements
-pass,80,pass|passed|passing|passes
-study,80,study|studying|studied
-kind,80,kind|kindness|kinds|kinder
-describe,80,described|describes|description|describe
-individual,80,individual|individuals|individually
-something,80,something
-worship,80,worship|worshipping|worshipped
-conference,80,conference|conferences
-fall,80,fall|fallen|falls|fell|falling
-israel,80,israel
-wife,80,wife|wives
-ago,80,ago
-beloved,80,beloved
-comfort,80,comfort|comforting|comforted|comforts
-daughter,80,daughter|daughters
-ever,80,ever
-sacrament,80,sacrament|sacraments
-allow,80,allow|allows|allowing|allowed
-general,80,general
-humble,80,humble|humility|humbly|humbled|humbling|humblest
-mother,80,mother|mothers
-possible,80,possible|possibilities|possibility
-trial,80,trials|tribulation|adversity|trial|adversities
-law,80,law|laws
-opportunity,80,opportunity|opportunities
-have,80,d|ve
-glory,80,glory|glorified|glories|glorify|glorifies
-happen,80,happened|happen|happening|happens
-patriarch,80,patriarchal|patriarch|patriarchs
-try,80,try|trying|tried|tries
-week,80,week|weeks|weekly
-nature,80,nature|natural|natures
-pain,80,pain|pains|painful
-sacrifice,80,sacrifice|sacrifices|sacrificed
-thou,80,thou
-choice,80,choices|choice
-behold,80,behold|beheld
-around,80,around
-sometimes,80,sometimes
-visit,80,visit|visited|visits|visiting
-consider,80,consider|considered|considering|considers
-declare,80,declared|declare|declares|declaring
-however,80,however
-manifest,80,manifest|manifested|manifestation|manifestations
-principle,80,principles|principle
-resurrect,80,resurrection|resurrected
-three,80,three
-youth,80,youth
-authority,80,authority|authorities
-enter,80,enter|entered|entering|enters
-journey,80,journey|journeyed|journeys
-save,80,save|saved|saving|saves
-state,80,state|stated|states|statement|statements
-next,80,next
-recognize,80,recognize|recognized|recognizing|recognizes
-clear,80,clear|clearly|clearer|clearing
-create,80,create|created|creation|creating|creates|creations
-early,80,early|earlier|earliest
-key,80,keys|key
-will,80,willing|ll|wills
-someone,80,someone
-record,80,record|recorded|records
-show,80,show|showed|shown|showing|shows
-story,80,story|stories
-talk,80,talk|talking|talked|talks
-everything,80,everything
-person,80,person|persons
-redeemer,80,redeemer
-send,80,sent|send|sends|sending
-alma,150,alma
-message,150,message|messages|messaging
-perhaps,150,perhaps
-seem,150,seem|seemed|seems
-toward,150,toward|towards
-alone,150,alone
-circumstance,150,circumstances|circumstance
-draw,150,draw|drawn|drawing|draws|drew
-miracle,150,miracles|miracle
-redeem,150,redemption|redeem|redeeming|redeemed
-water,150,water|waters
-beauty,150,beautiful|beauty
-really,150,really
-sure,150,sure|surely|surety|surest
-different,150,different
-easy,150,easy|easily|easier|easiest
-care,150,care|cares|caring|cared
-nephite,150,nephites|lamanites|lamanite|nephite
-express,150,express|expressed|expression|expressing
-overcome,150,overcome|overcame|overcoming
-remain,150,remain|remained|remains|remaining
-salvation,150,salvation
-center,150,center|centered|centers|centering
-confidence,150,confidence|confident
-connect,150,connection|connect|connected|connecting
-lift,150,lift|lifted|lifting|lifts
-set,150,set|sets|setting
-strive,150,strive|striving
-complete,150,complete|completely|completed|completing
-forth,150,forth
-reach,150,reach|reaching|reached|reaches
-among,150,among
-endure,150,enduring|endure|endured|endures
-beyond,150,beyond
-cause,150,cause|caused|causes|causing
-difficult,150,difficult
-rest,150,rest|rested|rests|resting
-break,150,broken|broke|breaking|break
-influence,150,influence|influenced|influences|influencing
-move,150,moved|move|moving|moves
-rise,150,rise|rising|risen|rose
-small,150,small|smaller
-appear,150,appeared|appearance|appear|appears|appearances
-final,150,finally|final
-bind,150,bound|bind|binds|binding
-burden,150,burdens|burden|burdened
-nation,150,nations|country|countries|nation|nationality
-decision,150,decisions|decision
-forget,150,forgotten|forget|forgetting
-stay,150,stay|stayed|staying|stays
-whether,150,whether
-bishop,150,bishop|bishops
-honor,150,honor|honored|honoring|honors|honour
-night,150,night|nights
-oppose,150,opposed|opposition|oppose|opposing
-presence,150,presence
-angel,150,angels|angel
-assign,150,assignment|assigned|assignments|assign|assigning
-commit,150,commitment|committed|commitments|commit|committing
-generation,150,generation|generations
-join,150,join|joined|joining
-king,150,king|kings
-morning,150,morning
-recent,150,recently|recent
-remind,150,reminded|reminds|remind|reminding
-you,150,thee
-able,150,able
-pure,150,pure|purity|purest
-salt,150,salt
-therefore,150,therefore
-write,150,wrote|written|write|writing|writes
-concern,150,concerning|concerns|concern|concerned
-essential,150,essential|essence
-forever,150,forever
-free,150,free|freedom|freely|freed|frees|freedoms|freest
-hath,150,hath
-sincere,150,sincere|sincerely
-within,150,within
-area,150,area|areas
-especially,150,especially
-nothing,150,nothing
-five,150,five
-carry,150,carry|carried|carrying|carries
-enough,150,enough
-explain,150,explained|explaining|explain|explains
-fear,150,fear|fears|feared|fearing
-grace,150,grace
-month,150,months|month
-struggle,150,struggling|struggle|struggled|struggles
-access,150,access|accessing
-fight,150,war|battle|fight|battling|fighting|fought|wars
-exalt,150,exaltation|exalted|exalt|exalting
-precious,150,precious
-put,150,put|puts
-rather,150,rather
-realize,150,realized|realize|realizing
-respond,150,responded|respond|responding|responds
-responsible,150,responsibilities|responsibility|responsible
-though,150,though
-through,150,throughout
-tithe,150,tithing|tithes|tithe
-convert,150,conversion|converted|converts|convert|conversions
-differ,150,difference|differences|differ|differed|differs
-forward,150,forward
-foundation,150,foundation|foundations
-listen,150,listen|listened|listening|listens
-start,150,started|start|starting|starts
-tempt,150,temptation|temptations|tempted|tempting|tempt
-testament,150,testament
-weak,150,weaknesses|weakness|weak|weaker
-abide,150,abide|abiding|abode
-arm,150,arms|armed|arm
-attend,150,attend|attending|attended
-city,150,city|cities
-course,150,course
-expect,150,expect|expectations|expected|expects|expecting
-history,150,history|histories
-near,150,near|nearly|nearer|nearing
-obedience,150,obedience|obey|obeyed|obeying
-quorum,150,quorum|quorums
-refer,150,referred|refers|reference|refer|references
-rejoice,150,rejoice|rejoiced|rejoicing|rejoices
-sit,150,sit|sat|sitting|sits
-symbol,150,symbol|symbolic|symbolism|symbols|symbolically
-tree,150,tree|trees
-certain,150,certain|certainly
-constant,150,constant|constantly
-far,150,far|farther
-fruit,150,fruit|fruits
-judge,150,judgment|judge|judged|judging|judges|judgments
-lesson,150,lesson|lessons
-side,150,side|sides
-ultimate,150,ultimately|ultimate
-worth,150,worthy|worth
-age,150,age|ages|aging|aged
-body,150,body|bodies
-confirm,150,confirmation|confirmed|confirm|confirms
-devote,150,devotion|devoted|devote|devoting|devotions
-encourage,150,encourage|encouraged|encourages|encouraging
-everyone,150,everyone
-meek,150,tender|meek|gently|meekness|gentle|tenderly
-john,150,john
-partake,150,partake|partaking|partook
-plead,150,pleaded|pleading|pled|plead|pleads
-privilege,150,privilege|privileges|privileged
-raise,150,raise|raised|raises|raising
-relief,150,relief
-seventy,150,seventies|seventy
-since,150,since
-ability,150,ability|abilities
-accord,150,according|accord|accords
-across,150,across
-branch,150,branch|branches
-companion,150,companion|companionship|companions
-dark,150,darkness|dark|darkest|darker
-david,150,david
-exercise,150,exercise|exercising|exercised|exercises
-prompt,150,promptings|prompting|prompted|prompt
-cry,150,cried|cry|crying|cries
-dedicate,150,dedicated|dedication|dedicate|dedications
-neighbor,150,neighbors|neighbor|neighbour|neighboring
-neither,150,neither
-physical,150,physical|physically
-real,150,real
-reason,150,reason|reasons|reasoned
-rock,150,rock|rocks
-several,150,several
-sorrow,150,sorrow|sorrows|sorrowing
-head,250,head|heads|heading|headed
-immediate,250,immediately|immediate
-intent,250,intent|intentional
-mine,250,mine|mining
-unite,250,united|unite|uniting|unites
-account,250,account|accounts|accounting|accounted
-compassion,250,compassion|compassionate
-endow,250,endowment|endowed|endows|endowments|endow
-gain,250,gain|gained|gaining
-infinite,250,infinite
-pay,250,pay|paid|paying
-religion,250,religious|religion|religions
-room,250,room|rooms
-wear,250,wear|worn|wearing|wore|wears
-accept,250,accept|accepted|accepting
-anything,250,anything
-fast,250,fast|faster|fasting|fasted
-four,250,four
-hard,250,hard|harder|hardest
-source,250,source|sources
-add,250,added|add|adding|adds
-bond,250,bond|bonded|bonds
-embrace,250,embrace|embracing|embraced
-event,250,events|event
-imagine,250,imagine|imagined
-past,250,past
-point,250,point|points|pointed|pointing
-protect,250,protect|protection|protected|protecting|protects
-sing,250,sing|sang|singing|sung
-school,250,school|schooled|schools
-situation,250,situation|situations
-spend,250,spent|spend|spending
-belong,250,belonging|belong|belonged|belongs
-bright,250,brighter|brightness|brightness|bright|brightly
-instead,250,instead
-reality,250,reality|realities
-step,250,step|stepped|steps
-thus,250,thus
-affliction,250,afflictions|affliction
-counselor,250,counselor|counselors
-difficulty,250,difficulties|difficulty
-else,250,else
-extend,250,extended|extend|extends|extending
-glorious,250,glorious
-identity,250,identity|identities
-impress,250,impressed|impression|impressions|impress
-process,250,process|processes|processing
-sense,250,sense|sensed|senses|sensing
-tear,250,tears|tear|torn
-already,250,already
-bridge,250,bridge|bridges
-husband,250,husband|husbands
-land,250,land|landed|lands|landing
-profound,250,profound
-surprise,250,surprised|surprise|surprising|surprises
-thought,250,thoughts
-trouble,250,troubled|trouble|troubles|troubling
-avoid,250,avoid|avoiding|avoided
-cross,250,cross|crossed|crosses|crossing
-door,250,door|doors
-favor,250,favor|favoring
-future,250,future
-helaman,250,helaman
-hour,250,hours|hour
-perform,250,performed|perform|performing|performs
-repeat,250,repeatedly|repeated|repeat|repeating
-stop,250,stop|stopped|stops|stopping
-twelve,250,twelve
-yoke,250,yoke|yoked|yokes|yoking
-along,250,along
-approach,250,approached|approach|approaches|approaching
-language,250,language|languages
-mark,250,mark|marked|marking|marks
-observe,250,observed|observe|observation|observations
-problem,250,problems|problem
-ready,250,ready
-role,250,role|roles
-servant,250,servants|servant
-stone,250,stone|stones
-wait,250,wait|waiting|waited|waits
-wind,250,wind|winds|wound|winded
-yea,250,yea
-abraham,250,abraham
-blind,250,blind|blindness|blinded|blindly|blinds|NA
-boy,250,boy|boys
-dead,250,dead
-decide,250,decided|decide
-dispensation,250,dispensation|dispensations
-knee,250,knelt|knees|knee|kneel|kneels|kneeling
-lehi,250,lehi
-line,250,line|lines
-paul,250,paul
-ponder,250,ponder|pondered|pondering
-propose,250,proposed|proposing
-pull,250,pull|pulled|pulling|pulls
-remarkable,250,remarkable
-result,250,result|resulted|resulting|results
-whole,250,whole
-appreciate,250,appreciation|appreciate|appreciated
-attention,250,attention
-car,250,car|cars
-enjoy,250,enjoy|enjoying|enjoyed
-force,250,force|forces|forcing|forced
-obtain,250,obtain|obtained|obtaining
-present,250,present|presented|presenting|presents
-whatever,250,whatever
-worry,250,worry|worried|worries|worrying
-clothe,250,clothing|clothes|clothe|clothed
-courage,250,courage
-doubt,250,doubt|doubts|doubted|doubting
-enable,250,enabling|enable|enables|enabled
-establish,250,established|establish|establishing
-flow,250,flow|flows|flowing|flowed
-lie,250,lay|lies|lie|lying
-oak,250,oaks
-organize,250,organization|organized|organize|organizations
-parable,250,parable|parables
-practice,250,practice|practices|practiced|practicing
-respect,250,respect|respects|respected
-sick,250,sick|sickness|sicknesses
-significant,250,significant
-storm,250,storm|storms
-welcome,250,welcome|welcomed|welcoming|welcomes
-whose,250,whose
-wrong,250,wrong|wrongs
-arrive,250,arrived|arriving|arrive
-capacity,250,capacity|capacities
-condition,250,conditions|condition|conditioned|conditioning
-culture,250,culture|cultures
-eventual,250,eventually|eventual
-measure,250,measure|measured|measuring
-mighty,250,mighty|mightiest
-potential,250,potential
-reflect,250,reflected|reflect|reflecting|reflects
-root,250,rooted|roots|root
-thousand,250,thousands|thousand
-verse,250,verses|verse
-vision,250,vision|visions
-address,250,address|addressed|addresses|addressing
-announce,250,announced|announce|announces
-catch,250,caught|catch
-everlasting,250,everlasting
-foot,250,feet|foot
-flesh,250,flesh
-form,250,form|forms|formed|forming
-jacob,250,jacob
-large,250,large|larger|largest
-less,250,least
-note,250,note|noted|noting|notes
-notice,250,noticed|notice|noticing
-nourish,250,nourish|nourished|nourishing|nourishes
-pattern,250,pattern|patterns
-regular,250,regularly|regular
-satan,250,satan
-short,250,short
-sign,250,sign|signs|signed
-travel,250,traveled|travel|traveling|travelled|travels
-assure,250,assured|assure|assures|assuring
-consistent,250,consistent|consistently
-develop,250,develop|developed|developing
-fact,250,fact|facts
-impact,250,impact|impacted
-importance,250,importance
-mistake,250,mistakes|mistake|mistaken
-moses,250,moses
-occur,250,occur|occurred|occurring|occurs
-pride,250,pride
-primary,250,primary
-reverent,250,reverence|reverent
-season,250,season|seasons|seasoned|seasoning
-transform,250,transform|transformed|transforms|transforming
-apply,250,apply|applies|applying|applied
-despite,250,despite
-drive,250,driven|drive|drove|driving|drives
-food,250,food
-front,250,front
-interest,250,interest|interesting|interested|interests
-moroni,250,moroni
-numb,250,number
-play,250,play|playing|played|plays
-rebellion,250,rebellion|rebellions
-remove,250,remove|removed|removes|removing
-sad,250,sadness|sad
-soon,250,soon|sooner
-veil,250,veil|veiled
-almost,250,almost
-ancient,250,ancient
-careful,250,carefully|careful
-christlike,250,christlike
-group,250,group|groups
-instruct,250,instructed|instruct|instructing|instructs
-perspective,250,perspective|perspectives
-phrase,250,phrase|phrases
-preach,250,preach|preaching|preached
-run,250,run|ran|running|runs
-response,250,response
-sight,250,sight|sights
-special,250,special
-view,250,view|viewed|viewing|views
-virtue,250,virtue|virtuous|virtues
-wave,250,waves|wave|waved|waving
-accomplish,250,accomplish|accomplished|accomplishing
-available,250,available
-base,250,based|base
-bread,250,bread
-class,250,class|classes
-compare,250,compared|comparing|compares|compare
-current,250,current|currently
-dallin,250,dallin
-effect,250,effect|effects
-emphasize,250,emphasized|emphasize|emphasizes|emphasizing
-limit,250,limited|limits|limit|limiting
-list,250,list|lists|listed
-miss,250,miss|missing|missed|misses
-preserve,250,preserved|preserve|preserves|preserving
-progress,250,progress|progressing|progressed
-quick,250,quickly|quick|quickest
-touch,250,touched|touching|touch|touches
-art,250,art|arts
-attribute,250,attributes|attribute
-belief,250,beliefs|belief
-community,250,community|communities
-confuse,250,confused|confusing|confuse|confuses
-deliver,250,deliver|delivered|delivering
-ear,250,ear|ears
-earnest,250,earnestly|earnest
-gong,250,gong
-integrity,250,integrity
-japanese,250,japanese
-mountain,250,mountains|mountain
-pour,250,pour|poured|pouring|pours
-social,250,social
-team,250,team|teams
-weapon,250,weapons|weapon
-wish,250,wish|wished
-assurance,250,assurance|assurances
-consequence,250,consequences|consequence
-crucial,250,crucial
-define,250,define|defined|defines|defining
-emma,250,emma
-garment,250,garment|garments
-inherit,250,inheritance|inherit|inherited|inheriting
-master,250,master|masters|NA
-maybe,250,maybe
-necessary,250,necessary
-none,250,none
-participate,250,participate|participating|participated
-patient,250,patient|patiently
-regardless,250,regardless
-reward,250,reward|rewarded|rewarding|rewards
-sweet,250,sweet|sweeter|sweetest
-valiant,250,valiant
-yes,250,yes
-activity,250,activities|activity
-beget,250,begotten
-council,250,council|councils
-couple,250,couples|couple|coupled
-decade,250,decade|decades
-due,250,due
-emotion,250,emotional|emotion|emotions
-exact,250,exactly|exact|NA
-fail,250,fail|failing|failed|fails
-frequent,250,frequently|frequent
-heed,250,heed|heeding
-kirtland,250,kirtland
-lake,250,lake|lakes
-major,250,major
-occasion,250,occasion|occasions
-peter,250,peter
-quiet,250,quiet|quieter
-reply,250,replied|reply
-rescue,250,rescue|rescued|rescuing
-unique,250,unique
+grouped_word,grouped_word_count,count_per_talk,group_size,points_group
+christ,2295,11.140776699029129,4 per talk,10
+jesus,1981,9.616504854368932,4 per talk,10
+god,1863,9.04368932038835,4 per talk,10
+lord,1341,6.509708737864078,4 per talk,10
+day,909,4.412621359223301,4 per talk,10
+would,636,3.087378640776699,3 per talk,15
+come,634,3.0776699029126213,3 per talk,15
+may,613,2.9757281553398056,1.9 per talk,20
+thing,554,2.6893203883495147,1.9 per talk,20
+said,508,2.466019417475728,1.9 per talk,20
+unto,503,2.441747572815534,1.9 per talk,20
+way,490,2.378640776699029,1.9 per talk,20
+name,483,2.3446601941747574,1.9 per talk,20
+year,456,2.2135922330097086,1.9 per talk,20
+like,436,2.116504854368932,1.9 per talk,20
+shall,417,2.0242718446601944,1.9 per talk,20
+make,415,2.0145631067961167,1.9 per talk,20
+many,414,2.0097087378640777,1.9 per talk,20
+even,409,1.9854368932038835,1.9 per talk,20
+upon,394,1.912621359223301,1.9 per talk,20
+taught,382,1.854368932038835,1.2 per talk,35
+also,372,1.805825242718447,1.2 per talk,35
+every,371,1.800970873786408,1.2 per talk,35
+see,371,1.800970873786408,1.2 per talk,35
+need,368,1.7864077669902914,1.2 per talk,35
+could,352,1.7087378640776698,1.2 per talk,35
+great,352,1.7087378640776698,1.2 per talk,35
+first,347,1.6844660194174756,1.2 per talk,35
+work,334,1.6213592233009708,1.2 per talk,35
+others,323,1.5679611650485437,1.2 per talk,35
+new,298,1.4466019417475728,1.2 per talk,35
+man,285,1.383495145631068,1.2 per talk,35
+let,277,1.3446601941747574,1.2 per talk,35
+never,251,1.2184466019417477,1.2 per talk,35
+another,246,1.194174757281553,0.75 per talk,55
+today,242,1.174757281553398,0.75 per talk,55
+felt,242,1.174757281553398,0.75 per talk,55
+sin,239,1.1601941747572817,0.75 per talk,55
+made,235,1.1407766990291262,0.75 per talk,55
+place,225,1.0922330097087378,0.75 per talk,55
+live,223,1.0825242718446602,0.75 per talk,55
+take,223,1.0825242718446602,0.75 per talk,55
+say,223,1.0825242718446602,0.75 per talk,55
+living,220,1.0679611650485437,0.75 per talk,55
+hand,212,1.029126213592233,0.75 per talk,55
+meet,210,1.019417475728155,0.75 per talk,55
+two,206,1.0,0.75 per talk,55
+amen,200,0.970873786407767,0.75 per talk,55
+men,199,0.9660194174757282,0.75 per talk,55
+asked,199,0.9660194174757282,0.75 per talk,55
+away,197,0.9563106796116504,0.75 per talk,55
+want,196,0.9514563106796116,0.75 per talk,55
+might,194,0.941747572815534,0.75 per talk,55
+mind,188,0.912621359223301,0.75 per talk,55
+must,185,0.8980582524271845,0.75 per talk,55
+thought,184,0.8932038834951457,0.75 per talk,55
+blessed,182,0.883495145631068,0.75 per talk,55
+received,181,0.8786407766990292,0.75 per talk,55
+given,174,0.8446601941747572,0.75 per talk,55
+called,172,0.8349514563106796,0.75 per talk,55
+mean,172,0.8349514563106796,0.75 per talk,55
+think,172,0.8349514563106796,0.75 per talk,55
+back,169,0.8203883495145631,0.75 per talk,55
+much,168,0.8155339805825242,0.75 per talk,55
+part,164,0.7961165048543689,0.75 per talk,55
+yet,162,0.7864077669902912,0.75 per talk,55
+voice,160,0.7766990291262136,0.75 per talk,55
+well,157,0.7621359223300971,0.75 per talk,55
+knew,157,0.7621359223300971,0.75 per talk,55
+thy,156,0.7572815533980582,0.75 per talk,55
+look,156,0.7572815533980582,0.75 per talk,55
+last,153,0.7427184466019418,0.5 per talk,80
+bring,153,0.7427184466019418,0.5 per talk,80
+important,152,0.7378640776699029,0.5 per talk,80
+came,152,0.7378640776699029,0.5 per talk,80
+face,152,0.7378640776699029,0.5 per talk,80
+found,152,0.7378640776699029,0.5 per talk,80
+dear,151,0.7330097087378641,0.5 per talk,80
+second,151,0.7330097087378641,0.5 per talk,80
+return,148,0.7184466019417476,0.5 per talk,80
+thou,142,0.6893203883495146,0.5 per talk,80
+week,140,0.6796116504854369,0.5 per talk,80
+without,140,0.6796116504854369,0.5 per talk,80
+eye,139,0.6747572815533981,0.5 per talk,80
+general,136,0.6601941747572816,0.5 per talk,80
+end,135,0.6553398058252428,0.5 per talk,80
+understanding,134,0.6504854368932039,0.5 per talk,80
+little,134,0.6504854368932039,0.5 per talk,80
+something,131,0.6359223300970874,0.5 per talk,80
+please,130,0.6310679611650486,0.5 per talk,80
+old,129,0.6262135922330098,0.5 per talk,80
+loving,129,0.6262135922330098,0.5 per talk,80
+hear,128,0.6213592233009708,0.5 per talk,80
+later,128,0.6213592233009708,0.5 per talk,80
+bear,126,0.6116504854368932,0.5 per talk,80
+ago,125,0.6067961165048543,0.5 per talk,80
+coming,125,0.6067961165048543,0.5 per talk,80
+loved,125,0.6067961165048543,0.5 per talk,80
+restored,124,0.6019417475728155,0.5 per talk,80
+filled,123,0.5970873786407767,0.5 per talk,80
+saw,122,0.5922330097087378,0.5 per talk,80
+call,122,0.5922330097087378,0.5 per talk,80
+ever,122,0.5922330097087378,0.5 per talk,80
+following,122,0.5922330097087378,0.5 per talk,80
+matter,119,0.5776699029126213,0.5 per talk,80
+better,119,0.5776699029126213,0.5 per talk,80
+stand,116,0.5631067961165048,0.5 per talk,80
+three,115,0.558252427184466,0.5 per talk,80
+possible,114,0.5533980582524272,0.5 per talk,80
+promised,114,0.5533980582524272,0.5 per talk,80
+learned,113,0.5485436893203883,0.5 per talk,80
+speak,112,0.5436893203883495,0.5 per talk,80
+die,111,0.5388349514563107,0.5 per talk,80
+began,109,0.529126213592233,0.5 per talk,80
+deep,108,0.5242718446601942,0.5 per talk,80
+gave,107,0.5194174757281553,0.5 per talk,80
+get,107,0.5194174757281553,0.5 per talk,80
+toward,105,0.5097087378640777,0.5 per talk,80
+turn,105,0.5097087378640777,0.5 per talk,80
+heard,104,0.5048543689320388,0.5 per talk,80
+went,104,0.5048543689320388,0.5 per talk,80
+alone,103,0.5,0.5 per talk,80
+however,103,0.5,0.5 per talk,80
+best,103,0.5,0.5 per talk,80
+saying,102,0.4951456310679611,0.3 per talk,150
+next,101,0.4902912621359223,0.3 per talk,150
+sometimes,100,0.4854368932038835,0.3 per talk,150
+final,100,0.4854368932038835,0.3 per talk,150
+long,100,0.4854368932038835,0.3 per talk,150
+around,100,0.4854368932038835,0.3 per talk,150
+took,100,0.4854368932038835,0.3 per talk,150
+healing,99,0.4805825242718446,0.3 per talk,150
+circumstance,99,0.4805825242718446,0.3 per talk,150
+person,98,0.4757281553398058,0.3 per talk,150
+small,98,0.4757281553398058,0.3 per talk,150
+really,97,0.470873786407767,0.3 per talk,150
+clear,97,0.470873786407767,0.3 per talk,150
+cannot,96,0.4660194174757281,0.3 per talk,150
+set,96,0.4660194174757281,0.3 per talk,150
+behold,95,0.4611650485436893,0.3 per talk,150
+perhaps,95,0.4611650485436893,0.3 per talk,150
+walk,95,0.4611650485436893,0.3 per talk,150
+told,94,0.4563106796116505,0.3 per talk,150
+willing,94,0.4563106796116505,0.3 per talk,150
+making,93,0.4514563106796116,0.3 per talk,150
+easter,93,0.4514563106796116,0.3 per talk,150
+needed,92,0.4466019417475728,0.3 per talk,150
+different,90,0.4368932038834951,0.3 per talk,150
+someone,90,0.4368932038834951,0.3 per talk,150
+open,90,0.4368932038834951,0.3 per talk,150
+use,90,0.4368932038834951,0.3 per talk,150
+everything,88,0.4271844660194174,0.3 per talk,150
+hold,87,0.4223300970873786,0.3 per talk,150
+night,86,0.4174757281553398,0.3 per talk,150
+sincere,86,0.4174757281553398,0.3 per talk,150
+left,86,0.4174757281553398,0.3 per talk,150
+serving,86,0.4174757281553398,0.3 per talk,150
+begin,86,0.4174757281553398,0.3 per talk,150
+consider,85,0.4126213592233009,0.3 per talk,150
+beyond,85,0.4126213592233009,0.3 per talk,150
+lost,85,0.4126213592233009,0.3 per talk,150
+whether,85,0.4126213592233009,0.3 per talk,150
+going,84,0.4077669902912621,0.3 per talk,150
+invited,84,0.4077669902912621,0.3 per talk,150
+grow,83,0.4029126213592233,0.3 per talk,150
+whole,83,0.4029126213592233,0.3 per talk,150
+especially,83,0.4029126213592233,0.3 per talk,150
+including,83,0.4029126213592233,0.3 per talk,150
+done,83,0.4029126213592233,0.3 per talk,150
+among,83,0.4029126213592233,0.3 per talk,150
+state,82,0.3980582524271844,0.3 per talk,150
+recent,82,0.3980582524271844,0.3 per talk,150
+hard,82,0.3980582524271844,0.3 per talk,150
+thee,81,0.3932038834951456,0.3 per talk,150
+forth,81,0.3932038834951456,0.3 per talk,150
+keeping,81,0.3932038834951456,0.3 per talk,150
+month,80,0.3883495145631068,0.3 per talk,150
+beginning,80,0.3883495145631068,0.3 per talk,150
+decision,79,0.3834951456310679,0.3 per talk,150
+body,79,0.3834951456310679,0.3 per talk,150
+branch,79,0.3834951456310679,0.3 per talk,150
+inspired,78,0.3786407766990291,0.3 per talk,150
+put,78,0.3786407766990291,0.3 per talk,150
+known,77,0.3737864077669903,0.3 per talk,150
+precious,77,0.3737864077669903,0.3 per talk,150
+fear,76,0.3689320388349514,0.3 per talk,150
+able,76,0.3689320388349514,0.3 per talk,150
+experienced,75,0.3640776699029126,0.3 per talk,150
+though,75,0.3640776699029126,0.3 per talk,150
+gathering,75,0.3640776699029126,0.3 per talk,150
+recognize,75,0.3640776699029126,0.3 per talk,150
+hath,74,0.3592233009708738,0.3 per talk,150
+seen,74,0.3592233009708738,0.3 per talk,150
+tree,74,0.3592233009708738,0.3 per talk,150
+show,74,0.3592233009708738,0.3 per talk,150
+five,73,0.3543689320388349,0.3 per talk,150
+forward,73,0.3543689320388349,0.3 per talk,150
+became,73,0.3543689320388349,0.3 per talk,150
+declared,73,0.3543689320388349,0.3 per talk,150
+greatest,73,0.3543689320388349,0.3 per talk,150
+atoning,72,0.3495145631067961,0.3 per talk,150
+nothing,72,0.3495145631067961,0.3 per talk,150
+prepared,72,0.3495145631067961,0.3 per talk,150
+suffering,72,0.3495145631067961,0.3 per talk,150
+through,71,0.3446601941747573,0.3 per talk,150
+pas,71,0.3446601941747573,0.3 per talk,150
+easy,71,0.3446601941747573,0.3 per talk,150
+shared,70,0.3398058252427184,0.3 per talk,150
+tell,70,0.3398058252427184,0.3 per talk,150
+baptized,70,0.3398058252427184,0.3 per talk,150
+far,70,0.3398058252427184,0.3 per talk,150
+less,70,0.3398058252427184,0.3 per talk,150
+closer,70,0.3398058252427184,0.3 per talk,150
+since,69,0.3349514563106796,0.3 per talk,150
+visit,69,0.3349514563106796,0.3 per talk,150
+therefore,69,0.3349514563106796,0.3 per talk,150
+real,69,0.3349514563106796,0.3 per talk,150
+fall,69,0.3349514563106796,0.3 per talk,150
+within,69,0.3349514563106796,0.3 per talk,150
+access,68,0.3300970873786408,0.3 per talk,150
+area,68,0.3300970873786408,0.3 per talk,150
+increase,68,0.3300970873786408,0.3 per talk,150
+everyone,67,0.3252427184466019,0.3 per talk,150
+express,67,0.3252427184466019,0.3 per talk,150
+ultimate,67,0.3252427184466019,0.3 per talk,150
+course,67,0.3252427184466019,0.3 per talk,150
+rather,67,0.3252427184466019,0.3 per talk,150
+enter,66,0.3203883495145631,0.3 per talk,150
+greater,66,0.3203883495145631,0.3 per talk,150
+constant,66,0.3203883495145631,0.3 per talk,150
+talk,66,0.3203883495145631,0.3 per talk,150
+reason,66,0.3203883495145631,0.3 per talk,150
+ministering,66,0.3203883495145631,0.3 per talk,150
+enough,66,0.3203883495145631,0.3 per talk,150
+provide,65,0.3155339805825243,0.3 per talk,150
+city,65,0.3155339805825243,0.3 per talk,150
+prayed,65,0.3155339805825243,0.3 per talk,150
+seventy,64,0.3106796116504854,0.3 per talk,150
+weak,63,0.3058252427184466,0.3 per talk,150
+several,63,0.3058252427184466,0.3 per talk,150
+leave,63,0.3058252427184466,0.3 per talk,150
+calling,63,0.3058252427184466,0.3 per talk,150
+imagine,62,0.3009708737864077,0.3 per talk,150
+anything,62,0.3009708737864077,0.3 per talk,150
+near,62,0.3009708737864077,0.3 per talk,150
+broken,62,0.3009708737864077,0.3 per talk,150
+led,62,0.3009708737864077,0.3 per talk,150
+according,62,0.3009708737864077,0.3 per talk,150
+wanted,62,0.3009708737864077,0.3 per talk,150
+age,61,0.2961165048543689,0.15 per talk,250
+instead,61,0.2961165048543689,0.15 per talk,250
+helped,61,0.2961165048543689,0.15 per talk,250
+event,61,0.2961165048543689,0.15 per talk,250
+lived,60,0.2912621359223301,0.15 per talk,250
+described,60,0.2912621359223301,0.15 per talk,250
+dark,60,0.2912621359223301,0.15 per talk,250
+room,59,0.2864077669902912,0.15 per talk,250
+spoke,59,0.2864077669902912,0.15 per talk,250
+try,59,0.2864077669902912,0.15 per talk,250
+side,59,0.2864077669902912,0.15 per talk,250
+building,59,0.2864077669902912,0.15 per talk,250
+boy,58,0.2815533980582524,0.15 per talk,250
+point,58,0.2815533980582524,0.15 per talk,250
+tear,58,0.2815533980582524,0.15 per talk,250
+early,58,0.2815533980582524,0.15 per talk,250
+step,58,0.2815533980582524,0.15 per talk,250
+sent,58,0.2815533980582524,0.15 per talk,250
+glorious,58,0.2815533980582524,0.15 per talk,250
+center,58,0.2815533980582524,0.15 per talk,250
+brought,58,0.2815533980582524,0.15 per talk,250
+certain,58,0.2815533980582524,0.15 per talk,250
+becoming,57,0.2766990291262136,0.15 per talk,250
+virtue,57,0.2766990291262136,0.15 per talk,250
+reach,57,0.2766990291262136,0.15 per talk,250
+mine,57,0.2766990291262136,0.15 per talk,250
+meaning,56,0.2718446601941747,0.15 per talk,250
+third,56,0.2718446601941747,0.15 per talk,250
+already,56,0.2718446601941747,0.15 per talk,250
+differ,56,0.2718446601941747,0.15 per talk,250
+arm,56,0.2718446601941747,0.15 per talk,250
+knowing,55,0.2669902912621359,0.15 per talk,250
+across,55,0.2669902912621359,0.15 per talk,250
+born,55,0.2669902912621359,0.15 per talk,250
+reality,55,0.2669902912621359,0.15 per talk,250
+turned,55,0.2669902912621359,0.15 per talk,250
+used,55,0.2669902912621359,0.15 per talk,250
+situation,54,0.2621359223300971,0.15 per talk,250
+blind,54,0.2621359223300971,0.15 per talk,250
+along,54,0.2621359223300971,0.15 per talk,250
+future,54,0.2621359223300971,0.15 per talk,250
+learning,54,0.2621359223300971,0.15 per talk,250
+past,54,0.2621359223300971,0.15 per talk,250
+role,53,0.2572815533980582,0.15 per talk,250
+higher,53,0.2572815533980582,0.15 per talk,250
+evil,53,0.2572815533980582,0.15 per talk,250
+four,53,0.2572815533980582,0.15 per talk,250
+mistake,53,0.2572815533980582,0.15 per talk,250
+high,52,0.2524271844660194,0.15 per talk,250
+receiving,52,0.2524271844660194,0.15 per talk,250
+whatever,52,0.2524271844660194,0.15 per talk,250
+process,52,0.2524271844660194,0.15 per talk,250
+save,52,0.2524271844660194,0.15 per talk,250
+number,52,0.2524271844660194,0.15 per talk,250
+neither,52,0.2524271844660194,0.15 per talk,250
+oak,51,0.2475728155339805,0.15 per talk,250
+revealed,51,0.2475728155339805,0.15 per talk,250
+allow,51,0.2475728155339805,0.15 per talk,250
+song,51,0.2475728155339805,0.15 per talk,250
+sealed,51,0.2475728155339805,0.15 per talk,250
+praying,51,0.2475728155339805,0.15 per talk,250
+account,50,0.2427184466019417,0.15 per talk,250
+religion,50,0.2427184466019417,0.15 per talk,250
+seeking,50,0.2427184466019417,0.15 per talk,250
+head,50,0.2427184466019417,0.15 per talk,250
+adversary,50,0.2427184466019417,0.15 per talk,250
+self,49,0.2378640776699029,0.15 per talk,250
+trying,49,0.2378640776699029,0.15 per talk,250
+regular,49,0.2378640776699029,0.15 per talk,250
+attribute,49,0.2378640776699029,0.15 per talk,250
+met,49,0.2378640776699029,0.15 per talk,250
+carry,49,0.2378640776699029,0.15 per talk,250
+favor,49,0.2378640776699029,0.15 per talk,250
+includes,49,0.2378640776699029,0.15 per talk,250
+sealing,49,0.2378640776699029,0.15 per talk,250
+sign,48,0.233009708737864,0.15 per talk,250
+else,48,0.233009708737864,0.15 per talk,250
+accept,48,0.233009708737864,0.15 per talk,250
+car,48,0.233009708737864,0.15 per talk,250
+thus,48,0.233009708737864,0.15 per talk,250
+helping,48,0.233009708737864,0.15 per talk,250
+rock,48,0.233009708737864,0.15 per talk,250
+door,48,0.233009708737864,0.15 per talk,250
+died,48,0.233009708737864,0.15 per talk,250
+passed,48,0.233009708737864,0.15 per talk,250
+activity,48,0.233009708737864,0.15 per talk,250
+hour,47,0.2281553398058252,0.15 per talk,250
+close,47,0.2281553398058252,0.15 per talk,250
+resurrected,47,0.2281553398058252,0.15 per talk,250
+brings,47,0.2281553398058252,0.15 per talk,250
+provides,47,0.2281553398058252,0.15 per talk,250
+progress,47,0.2281553398058252,0.15 per talk,250
+soon,47,0.2281553398058252,0.15 per talk,250
+join,47,0.2281553398058252,0.15 per talk,250
+cause,47,0.2281553398058252,0.15 per talk,250
+explained,47,0.2281553398058252,0.15 per talk,250
+looked,47,0.2281553398058252,0.15 per talk,250
+healed,46,0.2233009708737864,0.15 per talk,250
+avoid,46,0.2233009708737864,0.15 per talk,250
+practice,46,0.2233009708737864,0.15 per talk,250
+suffered,46,0.2233009708737864,0.15 per talk,250
+bond,46,0.2233009708737864,0.15 per talk,250
+contention,45,0.2184466019417475,0.15 per talk,250
+looking,45,0.2184466019417475,0.15 per talk,250
+proposed,45,0.2184466019417475,0.15 per talk,250
+attention,45,0.2184466019417475,0.15 per talk,250
+mary,45,0.2184466019417475,0.15 per talk,250
+thinking,45,0.2184466019417475,0.15 per talk,250
+giving,45,0.2184466019417475,0.15 per talk,250
+whose,45,0.2184466019417475,0.15 per talk,250
+requires,45,0.2184466019417475,0.15 per talk,250
+line,45,0.2184466019417475,0.15 per talk,250
+pattern,45,0.2184466019417475,0.15 per talk,250
+taken,44,0.2135922330097087,0.15 per talk,250
+allows,44,0.2135922330097087,0.15 per talk,250
+thousand,44,0.2135922330097087,0.15 per talk,250
+reading,44,0.2135922330097087,0.15 per talk,250
+fill,44,0.2135922330097087,0.15 per talk,250
+gain,44,0.2135922330097087,0.15 per talk,250
+changed,44,0.2135922330097087,0.15 per talk,250
+yea,44,0.2135922330097087,0.15 per talk,250
+capacity,44,0.2135922330097087,0.15 per talk,250
+dead,44,0.2135922330097087,0.15 per talk,250
+stone,44,0.2135922330097087,0.15 per talk,250
+ready,44,0.2135922330097087,0.15 per talk,250
+storm,44,0.2135922330097087,0.15 per talk,250
+present,44,0.2135922330097087,0.15 per talk,250
+opposed,44,0.2135922330097087,0.15 per talk,250
+start,43,0.2087378640776699,0.15 per talk,250
+ancient,43,0.2087378640776699,0.15 per talk,250
+short,43,0.2087378640776699,0.15 per talk,250
+society,43,0.2087378640776699,0.15 per talk,250
+mighty,43,0.2087378640776699,0.15 per talk,250
+cry,43,0.2087378640776699,0.15 per talk,250
+satan,43,0.2087378640776699,0.15 per talk,250
+require,43,0.2087378640776699,0.15 per talk,250
+diligent,43,0.2087378640776699,0.15 per talk,250
+speaking,42,0.203883495145631,0.15 per talk,250
+remarkable,42,0.203883495145631,0.15 per talk,250
+taking,42,0.203883495145631,0.15 per talk,250
+fact,42,0.203883495145631,0.15 per talk,250
+appeared,42,0.203883495145631,0.15 per talk,250
+abide,42,0.203883495145631,0.15 per talk,250
+continued,42,0.203883495145631,0.15 per talk,250
+class,42,0.203883495145631,0.15 per talk,250
+sick,42,0.203883495145631,0.15 per talk,250
+significant,42,0.203883495145631,0.15 per talk,250
+happened,41,0.1990291262135922,0.15 per talk,250
+verse,41,0.1990291262135922,0.15 per talk,250
+sense,41,0.1990291262135922,0.15 per talk,250
+despite,41,0.1990291262135922,0.15 per talk,250
+expect,41,0.1990291262135922,0.15 per talk,250
+image,41,0.1990291262135922,0.15 per talk,250
+followed,41,0.1990291262135922,0.15 per talk,250
+flesh,41,0.1990291262135922,0.15 per talk,250
+served,41,0.1990291262135922,0.15 per talk,250
+wrong,40,0.1941747572815534,0.15 per talk,250
+condition,40,0.1941747572815534,0.15 per talk,250
+palm,40,0.1941747572815534,0.15 per talk,250
+quick,40,0.1941747572815534,0.15 per talk,250
+dallin,40,0.1941747572815534,0.15 per talk,250
+commanded,40,0.1941747572815534,0.15 per talk,250
+increased,40,0.1941747572815534,0.15 per talk,250
+sight,40,0.1941747572815534,0.15 per talk,250
+foot,40,0.1941747572815534,0.15 per talk,250
+yes,40,0.1941747572815534,0.15 per talk,250
+response,39,0.1893203883495145,0.15 per talk,250
+seem,39,0.1893203883495145,0.15 per talk,250
+tradition,39,0.1893203883495145,0.15 per talk,250
+lose,39,0.1893203883495145,0.15 per talk,250
+measure,39,0.1893203883495145,0.15 per talk,250
+almost,39,0.1893203883495145,0.15 per talk,250
+chosen,39,0.1893203883495145,0.15 per talk,250
+least,39,0.1893203883495145,0.15 per talk,250
+earnest,39,0.1893203883495145,0.15 per talk,250
+recorded,39,0.1893203883495145,0.15 per talk,250
+attend,39,0.1893203883495145,0.15 per talk,250
+list,38,0.1844660194174757,0.15 per talk,250
+patient,38,0.1844660194174757,0.15 per talk,250
+increasing,38,0.1844660194174757,0.15 per talk,250
+minute,38,0.1844660194174757,0.15 per talk,250
+cross,38,0.1844660194174757,0.15 per talk,250
+problem,38,0.1844660194174757,0.15 per talk,250
+realized,38,0.1844660194174757,0.15 per talk,250
+visited,38,0.1844660194174757,0.15 per talk,250
+available,38,0.1844660194174757,0.15 per talk,250
+goal,38,0.1844660194174757,0.15 per talk,250
+forgiven,38,0.1844660194174757,0.15 per talk,250
+saved,37,0.1796116504854369,0.15 per talk,250
+gathered,37,0.1796116504854369,0.15 per talk,250
+returned,37,0.1796116504854369,0.15 per talk,250
+proclamation,37,0.1796116504854369,0.15 per talk,250
+concern,37,0.1796116504854369,0.15 per talk,250
+exact,37,0.1796116504854369,0.15 per talk,250
+importance,37,0.1796116504854369,0.15 per talk,250
+enemy,37,0.1796116504854369,0.15 per talk,250
+stop,37,0.1796116504854369,0.15 per talk,250
+result,37,0.1796116504854369,0.15 per talk,250
+earlier,37,0.1796116504854369,0.15 per talk,250
+group,36,0.174757281553398,0.15 per talk,250
+music,36,0.174757281553398,0.15 per talk,250
+character,36,0.174757281553398,0.15 per talk,250
+include,36,0.174757281553398,0.15 per talk,250
+eventual,36,0.174757281553398,0.15 per talk,250
+caused,36,0.174757281553398,0.15 per talk,250
+built,36,0.174757281553398,0.15 per talk,250
+responded,36,0.174757281553398,0.15 per talk,250
+art,36,0.174757281553398,0.15 per talk,250
+jerusalem,36,0.174757281553398,0.15 per talk,250
+stronger,36,0.174757281553398,0.15 per talk,250
+adam,36,0.174757281553398,0.15 per talk,250
+special,36,0.174757281553398,0.15 per talk,250
+highest,36,0.174757281553398,0.15 per talk,250
+remain,36,0.174757281553398,0.15 per talk,250
+repeat,36,0.174757281553398,0.15 per talk,250
+welcome,36,0.174757281553398,0.15 per talk,250
+land,36,0.174757281553398,0.15 per talk,250
+shepherd,36,0.174757281553398,0.15 per talk,250
+describe,36,0.174757281553398,0.15 per talk,250
+front,36,0.174757281553398,0.15 per talk,250
+wherefore,36,0.174757281553398,0.15 per talk,250
+offered,36,0.174757281553398,0.15 per talk,250
+lake,36,0.174757281553398,0.15 per talk,250
+held,36,0.174757281553398,0.15 per talk,250
+continues,35,0.1699029126213592,0.15 per talk,250
+wrote,35,0.1699029126213592,0.15 per talk,250
+current,35,0.1699029126213592,0.15 per talk,250
+company,35,0.1699029126213592,0.15 per talk,250
+six,35,0.1699029126213592,0.15 per talk,250
+maybe,35,0.1699029126213592,0.15 per talk,250
+enduring,35,0.1699029126213592,0.15 per talk,250
+sing,35,0.1699029126213592,0.15 per talk,250
+single,35,0.1699029126213592,0.15 per talk,250
+kept,35,0.1699029126213592,0.15 per talk,250
+pride,35,0.1699029126213592,0.15 per talk,250
+studying,35,0.1699029126213592,0.15 per talk,250
+sad,35,0.1699029126213592,0.15 per talk,250
+using,35,0.1699029126213592,0.15 per talk,250
+wind,35,0.1699029126213592,0.15 per talk,250
+health,35,0.1699029126213592,0.15 per talk,250
+walked,35,0.1699029126213592,0.15 per talk,250
+flow,35,0.1699029126213592,0.15 per talk,250
+married,35,0.1699029126213592,0.15 per talk,250
+happen,35,0.1699029126213592,0.15 per talk,250
+focused,34,0.1650485436893204,0.15 per talk,250
+behind,34,0.1650485436893204,0.15 per talk,250
+ill,34,0.1650485436893204,0.15 per talk,250
+congregation,34,0.1650485436893204,0.15 per talk,250
+moved,34,0.1650485436893204,0.15 per talk,250
+evening,34,0.1650485436893204,0.15 per talk,250
+likewise,34,0.1650485436893204,0.15 per talk,250
+food,34,0.1650485436893204,0.15 per talk,250
+added,34,0.1650485436893204,0.15 per talk,250
+adult,34,0.1650485436893204,0.15 per talk,250
+oil,34,0.1650485436893204,0.15 per talk,250
+provided,34,0.1650485436893204,0.15 per talk,250
+wish,34,0.1650485436893204,0.15 per talk,250
+got,34,0.1650485436893204,0.15 per talk,250
+effect,34,0.1650485436893204,0.15 per talk,250
+belief,34,0.1650485436893204,0.15 per talk,250
+necessary,34,0.1650485436893204,0.15 per talk,250
+view,34,0.1650485436893204,0.15 per talk,250
+stood,34,0.1650485436893204,0.15 per talk,250
+seemed,33,0.1601941747572815,0.15 per talk,250
+sheep,33,0.1601941747572815,0.15 per talk,250
+answered,33,0.1601941747572815,0.15 per talk,250
+decided,33,0.1601941747572815,0.15 per talk,250
+occasion,33,0.1601941747572815,0.15 per talk,250
+fallen,33,0.1601941747572815,0.15 per talk,250
+asking,33,0.1601941747572815,0.15 per talk,250
+force,33,0.1601941747572815,0.15 per talk,250
+raise,33,0.1601941747572815,0.15 per talk,250
+struggle,33,0.1601941747572815,0.15 per talk,250
+season,33,0.1601941747572815,0.15 per talk,250
+started,33,0.1601941747572815,0.15 per talk,250
+united,33,0.1601941747572815,0.15 per talk,250
+moral,33,0.1601941747572815,0.15 per talk,250
+forget,33,0.1601941747572815,0.15 per talk,250
+emotion,33,0.1601941747572815,0.15 per talk,250
+growing,33,0.1601941747572815,0.15 per talk,250
+perspective,33,0.1601941747572815,0.15 per talk,250
+indeed,32,0.1553398058252427,0.15 per talk,250
+heavy,32,0.1553398058252427,0.15 per talk,250
+duty,32,0.1553398058252427,0.15 per talk,250
+noticed,32,0.1553398058252427,0.15 per talk,250
+reminded,32,0.1553398058252427,0.15 per talk,250
+forgotten,32,0.1553398058252427,0.15 per talk,250
+spoken,32,0.1553398058252427,0.15 per talk,250
+regardless,32,0.1553398058252427,0.15 per talk,250
+bind,32,0.1553398058252427,0.15 per talk,250
+poise,32,0.1553398058252427,0.15 per talk,250
+human,32,0.1553398058252427,0.15 per talk,250
+utah,32,0.1553398058252427,0.15 per talk,250
+begotten,32,0.1553398058252427,0.15 per talk,250
+testified,31,0.1504854368932038,0.15 per talk,250
+form,31,0.1504854368932038,0.15 per talk,250
+social,31,0.1504854368932038,0.15 per talk,250
+preparing,31,0.1504854368932038,0.15 per talk,250
+none,31,0.1504854368932038,0.15 per talk,250
+council,31,0.1504854368932038,0.15 per talk,250
+strengthening,31,0.1504854368932038,0.15 per talk,250
+dedicated,31,0.1504854368932038,0.15 per talk,250
+arrived,31,0.1504854368932038,0.15 per talk,250
+talent,31,0.1504854368932038,0.15 per talk,250
+impress,31,0.1504854368932038,0.15 per talk,250
+created,31,0.1504854368932038,0.15 per talk,250
+sought,31,0.1504854368932038,0.15 per talk,250
+patience,31,0.1504854368932038,0.15 per talk,250
+growth,31,0.1504854368932038,0.15 per talk,250
+concerning,31,0.1504854368932038,0.15 per talk,250
+quiet,31,0.1504854368932038,0.15 per talk,250
+returning,31,0.1504854368932038,0.15 per talk,250

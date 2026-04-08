@@ -1,0 +1,316 @@
+grouped_word,grouped_word_count,count_per_talk,group_size,points_group,candidate,variants,theme_group
+life,1216,5.902912621359223,4 per talk,10,1,life|lives|lifetime|lifetimes,plan of salvation
+father,1056,5.12621359223301,4 per talk,10,1,father|dad|fathers,family
+love,1018,4.941747572815534,4 per talk,10,1,love|loves|lovingly,commandments
+one,1018,4.941747572815534,4 per talk,10,1,one|ones|oneness,wildcard5
+savior,1014,4.922330097087379,4 per talk,10,1,savior|saviour|saviors,wildcard4
+church,937,4.548543689320389,4 per talk,10,1,church|churches,restoration
+covenant,826,4.009708737864078,4 per talk,10,1,covenants|covenant,gospel
+time,758,3.679611650485437,3 per talk,15,1,time|times,plan of salvation
+child,754,3.6601941747572817,3 per talk,15,1,children|child,family
+faith,745,3.616504854368932,3 per talk,15,1,faith|faithful|faithfully|faithfulness|faiths,gospel
+preside,730,3.5436893203883497,3 per talk,15,1,president|presidency|presidents|preside,wildcard1
+truth,710,3.4466019417475726,3 per talk,15,1,true|truth|truly|truths,restoration
+truth,710,3.4466019417475726,3 per talk,15,1,true|truth|truly|truths,restoration
+heaven,680,3.3009708737864076,3 per talk,15,1,heavenly|heaven|heavens,wildcard1
+heart,670,3.2524271844660193,3 per talk,15,1,heart|hearts|heartfelt|heartache|heartaches,beatitudes
+know,627,3.0436893203883497,3 per talk,15,1,know|knows,wildcard3
+power,617,2.995145631067961,1.9 per talk,20,1,power|powerful|powers,gifts of the spirit
+family,594,2.883495145631068,1.9 per talk,20,1,family|families|familiar,family
+temple,561,2.7233009708737863,1.9 per talk,20,1,temple|temples,restoration
+world,554,2.6893203883495147,1.9 per talk,20,1,world|worldly|worldwide|worlds,wildcard1
+holy,548,2.6601941747572817,1.9 per talk,20,1,holy|holiness,wildcard5
+prophet,542,2.6310679611650487,1.9 per talk,20,1,prophet|prophets|prophetic|seers|seer|prophesy,restoration
+bless,516,2.504854368932039,1.9 per talk,20,1,blessings|blessing|bless,discipleship
+help,509,2.470873786407767,1.9 per talk,20,1,help|helps|helpful,trials
+joy,500,2.4271844660194173,1.9 per talk,20,1,joy|joyful|joyfully|joys,gifts of the spirit
+feel,499,2.4223300970873787,1.9 per talk,20,1,feel|feelings|feeling|feels,wildcard3
+word,481,2.3349514563106797,1.9 per talk,20,1,words|word,scripture study
+teach,467,2.266990291262136,1.9 per talk,20,1,teach|teachings|teaching|teaches|teacher|teachers,missionary work
+testify,464,2.2524271844660193,1.9 per talk,20,1,testify|witness|witnesses,missionary work
+gospel,458,2.2233009708737863,1.9 per talk,20,1,gospel|gospels,gospel
+prayer,450,2.1844660194174756,1.9 per talk,20,1,pray|prayer|prayers|prayerfully,wildcard4
+son,438,2.1262135922330097,1.9 per talk,20,1,son|sons,family
+eternal,430,2.087378640776699,1.9 per talk,20,1,eternal|eternity|eternally|eternities,plan of salvation
+people,429,2.0825242718446604,1.9 per talk,20,1,people|peoples,wildcard2
+spirit,397,1.9271844660194175,1.9 per talk,20,1,spirit|spirits,gifts of the spirit
+serve,396,1.9223300970873787,1.9 per talk,20,1,serve|service|services|serviceable,missionary work
+nelson,364,1.766990291262136,1.2 per talk,35,1,nelson,scripture figure
+member,360,1.7475728155339805,1.2 per talk,35,1,members|member|membership,wildcard5
+mission,358,1.7378640776699028,1.2 per talk,35,1,mission|missionaries|missionary|missions,missionary work
+spiritual,355,1.7233009708737863,1.2 per talk,35,1,spiritual|spiritually,wildcard5
+brother,352,1.7087378640776698,1.2 per talk,35,1,brothers|brother|brethren,family
+good,338,1.6407766990291262,1.2 per talk,35,1,good|goodness|goods,wildcard2
+sister,336,1.6310679611650485,1.2 per talk,35,1,sisters|sister,family
+strong,324,1.5728155339805825,1.2 per talk,35,1,strength|strengthen|strong|strongly|strengths,wildcard3
+become,321,1.558252427184466,1.2 per talk,35,1,become,wildcard1
+book,321,1.558252427184466,1.2 per talk,35,1,book|books,scripture study
+sacred,321,1.558252427184466,1.2 per talk,35,1,sacred,wildcard3
+experience,319,1.5485436893203883,1.2 per talk,35,1,experience|experiences,wildcard2
+receive,316,1.5339805825242718,1.2 per talk,35,1,receive|receiveth,wildcard3
+peace,308,1.4951456310679612,1.2 per talk,35,1,peace|peacemakers|peacemaker|peaceful|peaceable,beatitudes
+peace,308,1.4951456310679612,1.2 per talk,35,1,peace|peacemakers|peacemaker|peaceful|peaceable,gifts of the spirit
+invite,306,1.4854368932038835,1.2 per talk,35,1,invite|invitation|invites|invitations,wildcard3
+gift,302,1.4660194174757282,1.2 per talk,35,1,gift|gifts,gifts of the spirit
+young,298,1.4466019417475728,1.2 per talk,35,1,young,wildcard5
+testimony,296,1.4368932038834952,1.2 per talk,35,1,testimony|testimonies,gifts of the spirit
+testimony,296,1.4368932038834952,1.2 per talk,35,1,testimony|testimonies,missionary work
+doctrine,292,1.4174757281553398,1.2 per talk,35,1,doctrine|doctrines,wildcard5
+disciple,290,1.4077669902912622,1.2 per talk,35,1,disciples|discipleship|disciple,discipleship
+home,288,1.3980582524271845,1.2 per talk,35,1,home|homes,wildcard3
+ghost,280,1.3592233009708738,1.2 per talk,35,1,ghost,gospel
+mormon,276,1.3398058252427185,1.2 per talk,35,1,mormon|mormons,scripture study
+agency,273,1.325242718446602,1.2 per talk,35,1,act|agency|actions|acts|action,plan of salvation
+follow,268,1.3009708737864079,1.2 per talk,35,1,follow|followers|follower,wildcard4
+right,265,1.2864077669902914,1.2 per talk,35,1,right|righteous|righteousness|righteously|rights,beatitudes
+promise,264,1.2815533980582525,1.2 per talk,35,1,promise|promises,wildcard2
+earth,261,1.266990291262136,1.2 per talk,35,1,earth|earthly,plan of salvation
+repent,261,1.266990291262136,1.2 per talk,35,1,repentance|repent,gospel
+lead,260,1.2621359223300972,1.2 per talk,35,1,leaders|lead|leads|leader|leadership,wildcard4
+hope,259,1.2572815533980584,1.2 per talk,35,1,hope|hopeful|hopes|hopeless|hopefully,wildcard5
+joseph,257,1.2475728155339805,1.2 per talk,35,1,joseph,restoration
+scripture,254,1.233009708737864,1.2 per talk,35,1,scriptures|scripture,scripture study
+plan,252,1.2233009708737863,1.2 per talk,35,1,plan|plans,plan of salvation
+full,252,1.2233009708737863,1.2 per talk,35,1,full|fully|fulness|fulfill,restoration
+friend,251,1.2184466019417475,1.2 per talk,35,1,friends|friend,wildcard5
+give,248,1.203883495145631,1.2 per talk,35,1,give|gives,wildcard5
+saint,246,1.1941747572815533,0.75 per talk,55,1,saints|saint,discipleship
+keep,246,1.1941747572815533,0.75 per talk,55,1,keep|keeps,commandments
+command,243,1.1796116504854368,0.75 per talk,55,1,commandments|commandment|command|commands,commandments
+remember,243,1.1796116504854368,0.75 per talk,55,1,remember,wildcard1
+always,238,1.1553398058252426,0.75 per talk,55,1,always,wildcard4
+house,229,1.1116504854368932,0.75 per talk,55,1,house|houses,wildcard3
+find,225,1.0922330097087378,0.75 per talk,55,1,find|finds,discipleship
+personal,221,1.0728155339805825,0.75 per talk,55,1,personal|personally,wildcard5
+perfect,212,1.029126213592233,0.75 per talk,55,1,perfect|perfectly|perfection|perfections,wildcard5
+atonement,210,1.0194174757281553,0.75 per talk,55,1,atonement|atone,wildcard1
+ordinance,209,1.0145631067961165,0.75 per talk,55,1,ordinances|ordinance,gospel
+example,208,1.0097087378640777,0.75 per talk,55,1,example|examples,discipleship
+divine,208,1.0097087378640777,0.75 per talk,55,1,divine,trials
+light,205,0.9951456310679612,0.75 per talk,55,1,light|lights,gifts of the spirit
+soul,201,0.9757281553398058,0.75 per talk,55,1,soul|souls,wildcard3
+russell,198,0.9611650485436893,0.75 per talk,55,1,russell,scripture figure
+mortal,195,0.9466019417475728,0.75 per talk,55,1,mortal|mortality|mortals,wildcard1
+gratitude,195,0.9466019417475728,0.75 per talk,55,1,grateful|gratitude|thank,christlike attributes
+priesthood,192,0.9320388349514563,0.75 per talk,55,1,priesthood|priesthoods,restoration
+woman,191,0.9271844660194175,0.75 per talk,55,1,woman|women,wildcard5
+trust,189,0.9174757281553398,0.75 per talk,55,1,trust|trusts,wildcard3
+elder,189,0.9174757281553398,0.75 per talk,55,1,elder|elders,missionary work
+latter,185,0.8980582524271845,0.75 per talk,55,1,latter,wildcard1
+relation,184,0.8932038834951457,0.75 per talk,55,1,relationship|relationships|relation|relations,wildcard2
+desire,184,0.8932038834951457,0.75 per talk,55,1,desire|desires,beatitudes
+learn,184,0.8932038834951457,0.75 per talk,55,1,learn,wildcard5
+knowledge,183,0.8883495145631068,0.75 per talk,55,1,knowledge|wise|wisdom,gifts of the spirit
+path,182,0.883495145631068,0.75 per talk,55,1,path|paths,wildcard5
+parent,181,0.8786407766990292,0.75 per talk,55,1,parents|parent|parenting,family
+mercy,180,0.8737864077669902,0.75 per talk,55,1,mercy|merciful|mercies,beatitudes
+seek,180,0.8737864077669902,0.75 per talk,55,1,seek|seeks,wildcard2
+stake,178,0.8640776699029126,0.75 per talk,55,1,ward|stake|stakes|wards,wildcard3
+moment,170,0.8252427184466019,0.75 per talk,55,1,moment|moments,wildcard5
+smith,167,0.8106796116504854,0.75 per talk,55,1,smith,wildcard1
+choose,161,0.7815533980582524,0.75 per talk,55,1,choose,wildcard1
+challenge,159,0.7718446601941747,0.75 per talk,55,1,challenges|challenge,trials
+change,159,0.7718446601941747,0.75 per talk,55,1,change|changes,wildcard5
+simple,159,0.7718446601941747,0.75 per talk,55,1,simple|simply,wildcard5
+happy,157,0.7621359223300971,0.75 per talk,55,1,happiness|happy,plan of salvation
+guide,157,0.7621359223300971,0.75 per talk,55,1,guide|guidance|guides,wildcard4
+together,156,0.7572815533980582,0.75 per talk,55,1,together,discipleship
+worship,155,0.7524271844660194,0.75 per talk,55,1,worship|worships,wildcard4
+often,155,0.7524271844660194,0.75 per talk,55,1,often,wildcard5
+humble,155,0.7524271844660194,0.75 per talk,55,1,humble|humility|humbly|humbling|humbleth,beatitudes
+humble,155,0.7524271844660194,0.75 per talk,55,1,humble|humility|humbly|humbling|humbleth,christlike attributes
+apostle,154,0.7475728155339806,0.5 per talk,80,1,apostles|apostle,restoration
+question,152,0.7378640776699029,0.5 per talk,80,1,question|questions,wildcard4
+reveal,151,0.7330097087378641,0.5 per talk,80,1,revelation|revelators|reveal|revelations,wildcard4
+still,150,0.7281553398058253,0.5 per talk,80,1,still|stillness,wildcard5
+share,146,0.7087378640776699,0.5 per talk,80,1,share|shares,missionary work
+sacrament,146,0.7087378640776699,0.5 per talk,80,1,sacrament|sacraments,wildcard4
+minister,143,0.6941747572815534,0.5 per talk,80,1,ministry|minister|administer|ministers|ministries,discipleship
+wife,142,0.6893203883495146,0.5 per talk,80,1,wife|wives,family
+conference,142,0.6893203883495146,0.5 per talk,80,1,conference|conferences,wildcard4
+effort,141,0.6844660194174758,0.5 per talk,80,1,efforts|effort,wildcard4
+kingdom,140,0.6796116504854369,0.5 per talk,80,1,kingdom|kingdoms,wildcard3
+sunday,140,0.6796116504854369,0.5 per talk,80,1,sunday|sabbath|sundays|sabbaths,commandments
+answer,140,0.6796116504854369,0.5 per talk,80,1,answer|answers,wildcard5
+purpose,139,0.6747572815533981,0.5 per talk,80,1,purpose|purposes,wildcard5
+focus,138,0.6699029126213593,0.5 per talk,80,1,focus|focuses,wildcard5
+believe,138,0.6699029126213593,0.5 per talk,80,1,believe,wildcard3
+understand,137,0.6650485436893204,0.5 per talk,80,1,understand,wildcard1
+prepare,136,0.6601941747572816,0.5 per talk,80,1,prepare|preparation|preparations|preparatory,wildcard4
+difficult,135,0.6553398058252428,0.5 per talk,80,1,difficult|difficulties|difficulty,trials
+read,134,0.6504854368932039,0.5 per talk,80,1,read|reads,scripture study
+offer,133,0.6456310679611651,0.5 per talk,80,1,offer|offers|offering|offerings,wildcard3
+ask,132,0.6407766990291263,0.5 per talk,80,1,ask,scripture study
+opportunity,130,0.6310679611650486,0.5 per talk,80,1,opportunity|opportunities,wildcard3
+nephi,128,0.6213592233009708,0.5 per talk,80,1,nephi,scripture figure
+kind,127,0.616504854368932,0.5 per talk,80,1,kind|kindness|kinds,christlike attributes
+beloved,125,0.6067961165048543,0.5 per talk,80,1,beloved,wildcard4
+sacrifice,122,0.5922330097087378,0.5 per talk,80,1,sacrifice|sacrifices,wildcard1
+daughter,122,0.5922330097087378,0.5 per talk,80,1,daughter|daughters,family
+sustain,121,0.587378640776699,0.5 per talk,80,1,sustain|support|supports,wildcard5
+mother,120,0.5825242718446602,0.5 per talk,80,1,mother|mothers,family
+nature,120,0.5825242718446602,0.5 per talk,80,1,nature|natural|natures,wildcard3
+principle,120,0.5825242718446602,0.5 per talk,80,1,principles|principle,gospel
+individual,119,0.5776699029126213,0.5 per talk,80,1,individual|individuals|individually,wildcard4
+baptism,118,0.5728155339805825,0.5 per talk,80,1,baptism|baptismal|baptize|baptisms,wildcard4
+manifest,115,0.558252427184466,0.5 per talk,80,1,manifest|manifestation|manifestations|manifests,wildcard1
+pain,115,0.558252427184466,0.5 per talk,80,1,pain|pains|painful,wildcard1
+wonder,114,0.5533980582524272,0.5 per talk,80,1,wonderful|wonder|wonders,wildcard3
+trial,113,0.5485436893203883,0.5 per talk,80,1,trials|tribulation|trial|adversity|adversities,discipleship
+trial,113,0.5485436893203883,0.5 per talk,80,1,trials|tribulation|trial|adversity|adversities,trials
+beauty,112,0.5436893203883495,0.5 per talk,80,1,beautiful|beauty|beauties,wildcard4
+message,112,0.5436893203883495,0.5 per talk,80,1,message|messages,wildcard2
+youth,110,0.5339805825242718,0.5 per talk,80,1,youth|youths,wildcard4
+law,109,0.529126213592233,0.5 per talk,80,1,law|laws,commandments
+direct,108,0.5242718446601942,0.5 per talk,80,1,direction|direct|directly|directions,wildcard5
+study,108,0.5242718446601942,0.5 per talk,80,1,study|studies,wildcard2
+authority,108,0.5242718446601942,0.5 per talk,80,1,authority|authorities,wildcard3
+celestial,106,0.5145631067961165,0.5 per talk,80,1,celestial,plan of salvation
+israel,105,0.5097087378640777,0.5 per talk,80,1,israel,scripture figure
+continue,102,0.49514563106796117,0.3 per talk,150,1,continue|continually|continuously|continuous,discipleship
+story,102,0.49514563106796117,0.3 per talk,150,1,story|stories,wildcard4
+choice,102,0.49514563106796117,0.3 per talk,150,1,choices|choice,wildcard2
+sure,101,0.49029126213592233,0.3 per talk,150,1,sure|surely|surety,wildcard5
+confidence,100,0.4854368932038835,0.3 per talk,150,1,confidence|confident,wildcard5
+glory,100,0.4854368932038835,0.3 per talk,150,1,glory|glories|glorify,wildcard5
+counsel,99,0.48058252427184467,0.3 per talk,150,1,counsel|counsels,wildcard2
+redeemer,98,0.47572815533980584,0.3 per talk,150,1,redeemer,wildcard5
+alma,97,0.470873786407767,0.3 per talk,150,1,alma,wildcard3
+journey,96,0.46601941747572817,0.3 per talk,150,1,journey|journeys,wildcard5
+key,95,0.46116504854368934,0.3 per talk,150,1,keys|key,wildcard4
+water,93,0.45145631067961167,0.3 per talk,150,1,water|waters,wildcard5
+forgive,93,0.45145631067961167,0.3 per talk,150,1,forgiveness|forgive,christlike attributes
+miracle,91,0.441747572815534,0.3 per talk,150,1,miracles|miracle,gifts of the spirit
+build,90,0.4368932038834951,0.3 per talk,150,1,build|builds,wildcard3
+comfort,90,0.4368932038834951,0.3 per talk,150,1,comfort|comforts,beatitudes
+grace,90,0.4368932038834951,0.3 per talk,150,1,grace,christlike attributes
+salvation,89,0.4320388349514563,0.3 per talk,150,1,salvation,plan of salvation
+restore,88,0.42718446601941745,0.3 per talk,150,1,restoration|restore,restoration
+influence,87,0.4223300970873786,0.3 per talk,150,1,influence|influences,wildcard1
+resurrect,85,0.41262135922330095,0.3 per talk,150,1,resurrection,plan of salvation
+patriarch,84,0.4077669902912621,0.3 per talk,150,1,patriarchal|patriarch|patriarchs,wildcard1
+nation,84,0.4077669902912621,0.3 per talk,150,1,country|nations|countries|nation|nationality,wildcard1
+essential,83,0.4029126213592233,0.3 per talk,150,1,essential|essence,wildcard1
+judge,81,0.3932038834951456,0.3 per talk,150,1,judgment|judge|judges|judgments,wildcard3
+pure,81,0.3932038834951456,0.3 per talk,150,1,pure|purity,beatitudes
+pure,81,0.3932038834951456,0.3 per talk,150,1,pure|purity,christlike attributes
+presence,81,0.3932038834951456,0.3 per talk,150,1,presence,wildcard5
+king,80,0.3883495145631068,0.3 per talk,150,1,king|kings,wildcard2
+bishop,78,0.3786407766990291,0.3 per talk,150,1,bishop|bishops,restoration
+quorum,78,0.3786407766990291,0.3 per talk,150,1,quorum|quorums,restoration
+charity,78,0.3786407766990291,0.3 per talk,150,1,charity|charitable,wildcard4
+john,77,0.3737864077669903,0.3 per talk,150,1,john,scripture figure
+care,77,0.3737864077669903,0.3 per talk,150,1,care|cares,wildcard5
+meek,76,0.36893203883495146,0.3 per talk,150,1,tender|meek|gently|meekness|tenderly|gentle,beatitudes
+meek,76,0.36893203883495146,0.3 per talk,150,1,tender|meek|gently|meekness|tenderly|gentle,christlike attributes
+heal,76,0.36893203883495146,0.3 per talk,150,1,heal|healer|healeth,gifts of the spirit
+burden,75,0.3640776699029126,0.3 per talk,150,1,burdens|burden,trials
+morning,75,0.3640776699029126,0.3 per talk,150,1,morning,wildcard5
+nephite,75,0.3640776699029126,0.3 per talk,150,1,nephites|lamanites|lamanite|nephite,wildcard4
+marriage,75,0.3640776699029126,0.3 per talk,150,1,marriage|seal|marry|marriages,gospel
+connect,75,0.3640776699029126,0.3 per talk,150,1,connection|connect|connections,wildcard2
+angel,74,0.3592233009708738,0.3 per talk,150,1,angels|angel,restoration
+rest,74,0.3592233009708738,0.3 per talk,150,1,rest|rests,wildcard5
+strive,73,0.35436893203883496,0.3 per talk,150,1,strive,wildcard1
+generation,73,0.35436893203883496,0.3 per talk,150,1,generation|generations,wildcard5
+responsible,73,0.35436893203883496,0.3 per talk,150,1,responsibility|responsibilities|responsible,wildcard3
+physical,72,0.34951456310679613,0.3 per talk,150,1,physical|physically,plan of salvation
+worth,71,0.3446601941747573,0.3 per talk,150,1,worthy|worth,wildcard1
+complete,70,0.33980582524271846,0.3 per talk,150,1,complete|completely,wildcard5
+forever,70,0.33980582524271846,0.3 per talk,150,1,forever,wildcard3
+convert,69,0.33495145631067963,0.3 per talk,150,1,conversion|converts|convert|conversions,missionary work
+companion,69,0.33495145631067963,0.3 per talk,150,1,companion|companionship|companions|companionships,missionary work
+obedience,69,0.33495145631067963,0.3 per talk,150,1,obedience|obey,commandments
+history,69,0.33495145631067963,0.3 per talk,150,1,history|historic|historical|histories|historically,wildcard4
+symbol,68,0.3300970873786408,0.3 per talk,150,1,symbol|symbolic|symbols|symbolism|symbolically,wildcard2
+lesson,68,0.3300970873786408,0.3 per talk,150,1,lesson|lessons,wildcard4
+servant,67,0.32524271844660196,0.3 per talk,150,1,servants|servant,wildcard5
+record,67,0.32524271844660196,0.3 per talk,150,1,record|records,wildcard3
+compassion,67,0.32524271844660196,0.3 per talk,150,1,compassion|compassionate,christlike attributes
+testament,66,0.32038834951456313,0.3 per talk,150,1,testament,scripture study
+free,65,0.3155339805825243,0.3 per talk,150,1,free|freely|freedom|frees|freedoms,wildcard4
+david,65,0.3155339805825243,0.3 per talk,150,1,david,scripture figure
+salt,65,0.3155339805825243,0.3 per talk,150,1,salt,wildcard2
+moroni,65,0.3155339805825243,0.3 per talk,150,1,moroni,scripture figure
+stay,64,0.3106796116504854,0.3 per talk,150,1,stay|stays,wildcard1
+foundation,63,0.3058252427184466,0.3 per talk,150,1,foundation|foundations,wildcard3
+sorrow,63,0.3058252427184466,0.3 per talk,150,1,sorrow|sorrows,wildcard5
+ability,63,0.3058252427184466,0.3 per talk,150,1,ability|abilities,wildcard4
+relief,62,0.30097087378640774,0.3 per talk,150,1,relief|relieves,wildcard5
+overcome,62,0.30097087378640774,0.3 per talk,150,1,overcome,wildcard4
+draw,62,0.30097087378640774,0.3 per talk,150,1,draw|draws,wildcard5
+fruit,61,0.2961165048543689,0.15 per talk,250,1,fruit|fruits,gifts of the spirit
+immediate,61,0.2961165048543689,0.15 per talk,250,1,immediately|immediate,wildcard5
+neighbor,60,0.2912621359223301,0.15 per talk,250,1,neighbor|neighbors|neighbour,wildcard1
+create,59,0.28640776699029125,0.15 per talk,250,1,create|creation|creations,plan of salvation
+primary,59,0.28640776699029125,0.15 per talk,250,1,primary,wildcard1
+tempt,59,0.28640776699029125,0.15 per talk,250,1,temptation|temptations|tempt,wildcard2
+moses,59,0.28640776699029125,0.15 per talk,250,1,moses,scripture figure
+intent,58,0.2815533980582524,0.15 per talk,250,1,intent|intentional|intents,wildcard1
+twelve,57,0.2766990291262136,0.15 per talk,250,1,twelve,wildcard1
+honor,55,0.2669902912621359,0.15 per talk,250,1,honor|honorable|honors|honour,commandments
+parable,55,0.2669902912621359,0.15 per talk,250,1,parable|parables,wildcard3
+assign,55,0.2669902912621359,0.15 per talk,250,1,assignment|assignments|assign,wildcard4
+affliction,54,0.2621359223300971,0.15 per talk,250,1,afflictions|affliction,wildcard2
+gather,54,0.2621359223300971,0.15 per talk,250,1,gather|gathers,wildcard2
+redeem,54,0.2621359223300971,0.15 per talk,250,1,redemption|redeem,wildcard1
+reverent,54,0.2621359223300971,0.15 per talk,250,1,reverence|reverent,wildcard2
+lift,54,0.2621359223300971,0.15 per talk,250,1,lift|lifts,wildcard2
+infinite,53,0.25728155339805825,0.15 per talk,250,1,infinite,wildcard4
+commit,52,0.2524271844660194,0.15 per talk,250,1,commitment|commit|commitments,wildcard2
+source,51,0.24757281553398058,0.15 per talk,250,1,source|sources,wildcard2
+husband,51,0.24757281553398058,0.15 per talk,250,1,husband|husbands,family
+profound,51,0.24757281553398058,0.15 per talk,250,1,profound,wildcard5
+culture,49,0.23786407766990292,0.15 per talk,250,1,culture|cultures,wildcard4
+paul,49,0.23786407766990292,0.15 per talk,250,1,paul,scripture figure
+language,49,0.23786407766990292,0.15 per talk,250,1,language|languages,wildcard5
+school,49,0.23786407766990292,0.15 per talk,250,1,school|schools,wildcard4
+counselor,47,0.22815533980582525,0.15 per talk,250,1,counselor|counselors,wildcard3
+fight,46,0.22330097087378642,0.15 per talk,250,1,war|fight|battle|wars|battles,wildcard4
+privilege,46,0.22330097087378642,0.15 per talk,250,1,privilege|privileges,wildcard1
+exalt,46,0.22330097087378642,0.15 per talk,250,1,exaltation|exalt,plan of salvation
+identity,46,0.22330097087378642,0.15 per talk,250,1,identity|identities,wildcard3
+vision,45,0.21844660194174756,0.15 per talk,250,1,vision|visions,wildcard5
+rejoice,45,0.21844660194174756,0.15 per talk,250,1,rejoice,wildcard4
+inspire,44,0.21359223300970873,0.15 per talk,250,1,inspiration|inspire,wildcard4
+lehi,44,0.21359223300970873,0.15 per talk,250,1,lehi,scripture figure
+doubt,43,0.2087378640776699,0.15 per talk,250,1,doubt|doubts,wildcard1
+christlike,43,0.2087378640776699,0.15 per talk,250,1,christlike,wildcard5
+prompt,43,0.2087378640776699,0.15 per talk,250,1,promptings|prompting|prompt,wildcard4
+embrace,43,0.2087378640776699,0.15 per talk,250,1,embrace|embraces,wildcard3
+dispensation,43,0.2087378640776699,0.15 per talk,250,1,dispensation|dispensations,restoration
+bright,43,0.2087378640776699,0.15 per talk,250,1,brightness|brightness|bright|brightly|brighten,wildcard3
+respect,43,0.2087378640776699,0.15 per talk,250,1,respect|respects,wildcard1
+courage,42,0.20388349514563106,0.15 per talk,250,1,courage,wildcard1
+protect,42,0.20388349514563106,0.15 per talk,250,1,protection|protect|protections,wildcard1
+listen,42,0.20388349514563106,0.15 per talk,250,1,listen,wildcard4
+helaman,41,0.19902912621359223,0.15 per talk,250,1,helaman,scripture figure
+potential,40,0.1941747572815534,0.15 per talk,250,1,potential,wildcard4
+peter,40,0.1941747572815534,0.15 per talk,250,1,peter,scripture figure
+consistent,39,0.18932038834951456,0.15 per talk,250,1,consistent|consistently,wildcard3
+jacob,39,0.18932038834951456,0.15 per talk,250,1,jacob,scripture figure
+everlasting,39,0.18932038834951456,0.15 per talk,250,1,everlasting,wildcard4
+safe,39,0.18932038834951456,0.15 per talk,250,1,safety|safe|safely,wildcard2
+bridge,38,0.18446601941747573,0.15 per talk,250,1,bridge|bridges,wildcard2
+bread,38,0.18446601941747573,0.15 per talk,250,1,bread,wildcard1
+master,38,0.18446601941747573,0.15 per talk,250,1,master|masters,wildcard4
+abraham,38,0.18446601941747573,0.15 per talk,250,1,abraham,scripture figure
+partake,38,0.18446601941747573,0.15 per talk,250,1,partake,wildcard4
+mountain,37,0.1796116504854369,0.15 per talk,250,1,mountains|mountain,wildcard2
+devote,37,0.1796116504854369,0.15 per talk,250,1,devotion|devote|devotions,wildcard4
+appreciate,37,0.1796116504854369,0.15 per talk,250,1,appreciation|appreciate,wildcard1
+assurance,36,0.17475728155339806,0.15 per talk,250,1,assurance|assurances,wildcard5
+ponder,36,0.17475728155339806,0.15 per talk,250,1,ponder,scripture study
+community,36,0.17475728155339806,0.15 per talk,250,1,community|communities,discipleship
+exercise,35,0.16990291262135923,0.15 per talk,250,1,exercise|exercises,wildcard5
+oppose,35,0.16990291262135923,0.15 per talk,250,1,opposition|oppose,wildcard1
+careful,35,0.16990291262135923,0.15 per talk,250,1,carefully|careful,wildcard4
+evidence,34,0.1650485436893204,0.15 per talk,250,1,evidence|evidences,wildcard2
+appear,33,0.16019417475728157,0.15 per talk,250,1,appearance|appear|appearances,wildcard1
+confirm,33,0.16019417475728157,0.15 per talk,250,1,confirmation|confirm|confirmations,wildcard4
+fast,33,0.16019417475728157,0.15 per talk,250,1,fast,commandments
+suffer,32,0.1553398058252427,0.15 per talk,250,1,suffer,wildcard5
+yoke,32,0.1553398058252427,0.15 per talk,250,1,yoke|yokes,wildcard4
+organize,32,0.1553398058252427,0.15 per talk,250,1,organization|organize|organizations,wildcard2
+knee,32,0.1553398058252427,0.15 per talk,250,1,knees|kneel|knee|kneels,wildcard3
+belong,32,0.1553398058252427,0.15 per talk,250,1,belong,wildcard2
